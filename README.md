@@ -7,7 +7,7 @@ Single C source file · Statically linked `libgit2` · Hard timeout so your shel
 
 </div>
 
-https://github.com/user-attachments/assets/e9a7520c-ce60-4006-bd51-43b1356c19a9
+https://github.com/user-attachments/assets/4638616f-2acb-4ccc-8597-7b4077686466
 
 ---
 
